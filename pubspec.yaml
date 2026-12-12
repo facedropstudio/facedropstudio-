@@ -1,7 +1,7 @@
-name: facedropstudio_ai
-description: Facedrop Studio AI
+name: facedrop_studio
+description: FACEDROP STUDIO AI - CGN GLOBAL
 publish_to: 'none'
-version: 1.0.0+1
+version: 1.0.0+2
 
 environment:
   sdk: '>=3.0.0 <4.0.0'
@@ -9,7 +9,7 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  supabase_flutter: ^2.5.0
+  image_picker: ^1.1.2
 
 dev_dependencies:
   flutter_test:
